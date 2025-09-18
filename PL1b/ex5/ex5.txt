@@ -1,0 +1,12 @@
+a) After using CTRL+C the program stops running. That means CTRL+C sends a signal that makes the 
+program stop running.
+
+c) The process should end after CTRL+\, but for some reason the process is ignored on my machine.
+The process, since the signal sent by CTRL+\ isn't been capturd, should end.
+
+e) With the way the code is built, both signals are captured and handled.
+
+f) "kill %1" will kill the first job from the ones showned by the command "jobs".
+
+g) "write" should be used because using "printf" is not a safe practice. Signals can be handled while
+"printf" is running for example.

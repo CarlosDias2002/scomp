@@ -1,0 +1,3 @@
+a) There will be created 16 processes, 1 parent and 15 childs
+
+b) I would put the print command inside the for loop and exit the child. that way only 4 child processes are created.

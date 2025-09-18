@@ -1,0 +1,1 @@
+a) Only the variable "a" is kepts the same at the vale a = 5.

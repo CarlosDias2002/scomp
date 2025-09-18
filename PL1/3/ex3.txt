@@ -1,0 +1,7 @@
+a)
+Vai criar 8 processos diferentes. O primeiro fork() criará 2 processos, o segundo fork() vai multiplicar
+por 2 os dois processos anteriormente criados, ficando assim com 4 processos. Por fim, o último fork()
+vai também multiplicar por 2 o número de processos existentes, o que nos obterá 8 processos.
+
+c)
+"SCOMP!" irá ser imprimida 8 vezes. Ou seja, cada processo existente irá imprimir "SCOMP!" uma vez.

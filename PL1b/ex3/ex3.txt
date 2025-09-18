@@ -1,0 +1,20 @@
+a) Sigaction is the more suitable option. Sigaction can examine and/or change the signal.
+
+b) sig - representes the signal
+   act - sets the action details for the signal
+   oact - (If not NULL) is used to store the previously set action details.
+
+d) It isn't possible, as both variables can have their values changed during handling.
+
+e)     sigaction(2)
+       sigaddset(3)
+       sigdelset(3)
+       sigemptyset(3)
+       sigfillset(3)
+       sigismember(3)
+       siglongjmp(3)        
+       signal(2)
+       sigpause(3)
+       sigpending(2)
+       sigprocmask(2)
+       sigqueue(2)

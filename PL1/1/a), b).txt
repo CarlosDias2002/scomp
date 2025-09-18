@@ -1,0 +1,13 @@
+a) Se o processo filho acabar primeiro o output vai ser: 
+		     1. x = 2
+		     3. 0; x = 2
+		     2. x = 0
+		     3. 1234; x = 0 
+E se o processo pai acabar primeiro:
+		     2. x = 0
+		     3. 1234; x = 0
+		     1. x = 2
+		     3. 0; x = 2
+
+
+b) Nao, porque se o processo filho correr primeiro que o pai entao o printf da linha 11 ocorrerá primeiro do que o da linha 9.
